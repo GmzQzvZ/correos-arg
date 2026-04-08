@@ -1,0 +1,902 @@
+<!DOCTYPE html
+    PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conecta Newsletter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <style type="text/css">
+        /* Reset básicos */
+        body,
+        table,
+        td,
+        h1,
+        h2,
+        h3,
+        h4,
+        p,
+        a,
+        div,
+        span {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+            font-family: 'Red Hat Display', Arial, sans-serif !important;
+        }
+
+        table,
+        td {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+
+        img {
+            -ms-interpolation-mode: bicubic;
+            border: 0;
+            height: auto;
+            line-height: 100%;
+            outline: none;
+            text-decoration: none;
+            display: block;
+        }
+
+        table {
+            border-collapse: collapse !important;
+        }
+
+        body {
+            height: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 100% !important;
+            background-color: #ffffff;
+        }
+
+        @media screen and (max-width: 600px) {
+            .nav-table-border {
+                border-bottom: none !important;
+            }
+
+            .container {
+                width: 100% !important;
+            }
+
+            .nav-item {
+                display: block !important;
+                width: 100% !important;
+                text-align: center !important;
+                padding: 10px 0 !important;
+                border-bottom: 1px solid #0a3a78 !important;
+            }
+
+            .last-nav-item {
+                border-bottom: none !important;
+            }
+
+            .nav-divider {
+                display: none !important;
+            }
+
+            .community-card {
+                width: 100% !important;
+                display: block !important;
+            }
+
+            .sponsor-table td {
+                display: block !important;
+                width: 100% !important;
+                text-align: center !important;
+            }
+
+            .footer-col {
+                display: block !important;
+                width: 100% !important;
+                text-align: center !important;
+            }
+
+            .dc-col-content {
+                width: 100% !important;
+                min-width: 100% !important;
+                display: block !important;
+                padding: 40px 20px 10px 20px !important;
+                box-sizing: border-box !important;
+            }
+
+            .dc-col-image {
+                width: 100% !important;
+                min-width: 100% !important;
+                display: block !important;
+                padding: 10px 20px 40px 20px !important;
+                box-sizing: border-box !important;
+            }
+
+            .dc-text {
+                text-align: center !important;
+                width: 100% !important;
+            }
+
+            .dc-h2 {
+                font-size: 22px !important;
+            }
+
+            .dc-h3 {
+                font-size: 15px !important;
+            }
+
+            .dc-p {
+                font-size: 14px !important;
+                text-align: center !important;
+            }
+
+            .dc-button-table {
+                margin: 0 auto !important;
+            }
+        }
+
+        .share {
+            text-decoration: none;
+            display: inline-block;
+            transition: opacity 0.3s;
+        }
+
+        .share:hover {
+            opacity: 0.8;
+        }
+
+        .share__icon {
+            font-size: 18px;
+            color: #ffffff;
+            margin-bottom: 2px;
+            display: block;
+        }
+
+        .share__text {
+            font-size: 9px;
+            font-weight: 800;
+            text-transform: uppercase;
+            line-height: 1;
+            color: #ffffff;
+            display: block;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+
+<body style="margin: 0; padding: 0; background-color: #ffffff; font-family: 'Red Hat Display', Arial, sans-serif;">
+    <table cellpadding="0" cellspacing="0" width="100%">
+        <tr>
+            <td align="center" style="padding: 0">
+                <!-- Contenedor Principal (600px) -->
+                <table cellpadding="0" cellspacing="0" width="600" class="container" style="max-width: 600px;">
+
+                    <!-- Logo -->
+                    <tr>
+                        <td align="center" style="padding-bottom: 0px;">
+                            <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/COnectaNewsletterLOGO.png"
+                                alt="Header Conecta" width="400"
+                                style="display: block; width: 100%; max-width: 350px; border: 0;" />
+                        </td>
+                    </tr>
+                    <!-- Separador -->
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+                    <!-- Hero Section -->
+                    <tr>
+                        <td align="center" valign="top">
+                            <table cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse;">
+                                <tr>
+                                    <td background="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/portada.jpeg"
+                                        bgcolor="#0a3a78" width="600" height="300" valign="top"
+                                        style="background-image: url('https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/portada.jpeg'); background-position: center center; background-size: cover; border-radius: 16px; position: relative;">
+                                        <div>
+                                            <table cellpadding="0" cellspacing="0" width="100%">
+                                                <tr>
+                                                    <!-- Lado Izquierdo: Fecha -->
+                                                    <td align="left" valign="top" style="padding-left: 50px;">
+                                                        <table cellpadding="0" cellspacing="0">
+                                                            <tr>
+                                                                <td bgcolor="#ffffff"
+                                                                    style="padding: 10px 25px; border-radius: 0 0 12px 12px; color: #1aa3cf; font-style: semi-bold; font-family: 'Red Hat Display', Arial, sans-serif; font-size: 14px; font-weight: 700;">
+                                                                    Marzo - 2026
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                    <!-- Lado Derecho: Badge Edición al borde -->
+                                                    <td align="right" valign="top">
+                                                        <table cellpadding="0" cellspacing="0" width="130"
+                                                            style="margin-top: -40px;">
+                                                            <tr>
+                                                                <td align="center" valign="middle"
+                                                                    style="background-image: url('https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/HEADEREDICIN.png'); background-repeat: no-repeat; background-position: center center; background-size: contain; width: 130px; height: 130px;">
+                                                                    <!-- Contenido del Badge Overlapping -->
+                                                                    <div style="padding-top: 0px;">
+                                                                        <div
+                                                                            style="color: #ffffff; font-family: 'Red Hat Display', Arial, sans-serif; font-size: 24px; font-weight: 800; line-height: 1; margin-top: -10px;">
+                                                                            01</div>
+                                                                        <div
+                                                                            style="color: #ffffff; font-family: 'Red Hat Display', Arial, sans-serif; font-size: 6px; font-weight: 300; text-transform: uppercase; letter-spacing: 1px;">
+                                                                            Edición</div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Separador -->
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+
+                    <!-- Navegación -->
+                    <tr>
+                        <td
+                            style="border-top: 1px solid #0a3a78; border-bottom: 1px solid #0a3a78; background-color: #ffffff; padding: 0;">
+                            <!-- Fila 1: 4 Columnas -->
+                            <table cellpadding="0" cellspacing="0" width="100%"
+                                style="border-bottom: 1px solid #0a3a78;">
+                                <tr class="nav-row">
+                                    <td align="center" width="25%" class="nav-item" style="padding: 10px 5px;">
+                                        <a href="https://landing-correos.web.app/index.html#editorial"
+                                            style="color: #0a3a78; font-size: 13px; font-weight: 700; text-decoration: none;">Editorial</a>
+                                    </td>
+                                    <td width="1" class="nav-divider" style="padding: 0; vertical-align: middle;">
+                                        <div
+                                            style="border-right: 1px solid #0a3a78; height: 12px; font-size: 1px; line-height: 1px;">
+                                            &nbsp;</div>
+                                    </td>
+                                    <td align="center" width="25%" class="nav-item" style="padding: 10px 5px;">
+                                        <a href="https://landing-correos.web.app/index.html#doble-click"
+                                            style="color: #0a3a78; font-size: 13px; font-weight: 700; text-decoration: none;">Doble
+                                            Click</a>
+                                    </td>
+                                    <td width="1" class="nav-divider" style="padding: 0; vertical-align: middle;">
+                                        <div
+                                            style="border-right: 1px solid #0a3a78; height: 12px; font-size: 1px; line-height: 1px;">
+                                            &nbsp;</div>
+                                    </td>
+                                    <td align="center" width="25%" class="nav-item" style="padding: 10px 5px;">
+                                        <a href="https://landing-correos.web.app/agenda.html"
+                                            style="color: #0a3a78; font-size: 13px; font-weight: 700; text-decoration: none;">Agenda
+                                            Institucional</a>
+                                    </td>
+                                    <td width="1" class="nav-divider" style="padding: 0; vertical-align: middle;">
+                                        <div
+                                            style="border-right: 1px solid #0a3a78; height: 12px; font-size: 1px; line-height: 1px;">
+                                            &nbsp;</div>
+                                    </td>
+                                    <td align="center" width="25%" class="nav-item" style="padding: 10px 5px;">
+                                        <a href="https://landing-correos.web.app/agenda.html#capacitacion"
+                                            style="color: #0a3a78; font-size: 13px; font-weight: 700; text-decoration: none;">Capacitación</a>
+                                    </td>
+                                </tr>
+                            </table>
+                            <!-- Fila 2: 3 Columnas -->
+                            <table cellpadding="0" cellspacing="0" width="100%">
+                                <tr class="nav-row">
+                                    <td align="center" width="33.33%" class="nav-item" style="padding: 10px 5px;">
+                                        <a href="https://landing-correos.web.app/comunidad.html"
+                                            style="color: #0a3a78; font-size: 13px; font-weight: 700; text-decoration: none;">Nuestra
+                                            Comunidad</a>
+                                    </td>
+                                    <td width="1" class="nav-divider" style="padding: 0; vertical-align: middle;">
+                                        <div
+                                            style="border-right: 1px solid #0a3a78; height: 12px; font-size: 1px; line-height: 1px;">
+                                            &nbsp;</div>
+                                    </td>
+                                    <td align="center" width="33.33%" class="nav-item" style="padding: 10px 5px;">
+                                        <a href="https://landing-correos.web.app/sector.html"
+                                            style="color: #0a3a78; font-size: 13px; font-weight: 700; text-decoration: none;">Sector
+                                            y Contexto</a>
+                                    </td>
+                                    <td width="1" class="nav-divider" style="padding: 0; vertical-align: middle;">
+                                        <div
+                                            style="border-right: 1px solid #0a3a78; height: 12px; font-size: 1px; line-height: 1px;">
+                                            &nbsp;</div>
+                                    </td>
+                                    <td align="center" width="33.33%" class="nav-item last-nav-item"
+                                        style="padding: 10px 5px;">
+                                        <a href="https://landing-correos.web.app/index.html#indices"
+                                            style="color: #0a3a78; font-size: 13px; font-weight: 700; text-decoration: none;">Índice
+                                            Mensual de Costos</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+
+                    <!-- Separador -->
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+
+                    <!-- Editorial Header -->
+                    <tr>
+                        <td>
+                            <table cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <td width="70%" valign="top">
+                                        <div style="color: #0a3a78; font-size: 13px; text-decoration: none;">
+                                            <a href="https://landing-correos.web.app/index.html#editorial"
+                                                id="editorial"
+                                                style="color: #0a3a78; text-decoration: none; font-weight: 800;">EDITORIAL</a>
+                                            <div style="border-top: 1px solid #0a3a78; width: 100%; margin: 5px 0;">
+                                            </div>
+                                            <div
+                                                style="color: #0a3a78; font-size: 10px; font-weight: 600; text-align: right; padding-top: 5px;">
+                                                Marcelo Wirth / Presidente de AECAUM</div>
+                                        </div>
+                                    </td>
+                                    <td width="30%" align="right" style="padding-left: 20px;">
+                                        <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/AECApresidente3.jpg"
+                                            alt="AECApresidente 3" width="120"
+                                            style="border-radius: 8px; display: block;" />
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Editorial Content -->
+                    <tr>
+                        <td style="padding: 30px 0;">
+                            <h2
+                                style="color: #0a3a78; font-size: 13px; font-size: 13px; font-size: 24px; font-weight: 800; text-align: center; line-height: 1.2; margin: 0 0 10px 0;">
+                                Logística de Última Milla:</h2>
+                            <p
+                                style="color: #1aa3cf; font-style: semi-bold; font-size: 18px; font-weight: 600; text-align: center; margin: 0 0 25px 0;">
+                                Nuevo espacio de innovación y diálogo sectorial.</p>
+
+                            <p
+                                style="color: #7a7a7a; font-size: 15px; line-height: 1.6; text-align: justify; margin-bottom: 15px;">
+                                La logística de última milla se ha convertido en una infraestructura crítica para el
+                                desarrollo productivo, el comercio y la vida cotidiana en la Argentina. Detrás de cada
+                                envío hay empresas, trabajadores, tecnología y una red compleja que sostiene el
+                                funcionamiento de la economía real. En ese contexto, AECAUM asume el compromiso de
+                                representar al sector con responsabilidad, visión estratégica y vocación de diálogo.
+                                Este primer número del newsletter institucional marca el inicio de un nuevo espacio de
+                                comunicación pensado para compartir información relevante, visibilizar el trabajo de
+                                nuestras empresas socias y consolidar una agenda común. Creemos que el crecimiento del
+                                sector requiere instituciones fuertes, reglas claras y una mirada de largo plazo que
+                                combine competitividad, innovación y formación.
+                            </p>
+                            <p style="color: #7a7a7a; font-size: 15px; line-height: 1.6; text-align: justify;">
+                                Desde AECAUM impulsamos una agenda centrada en la profesionalización de la actividad, la
+                                capacitación continua y la incorporación de nuevas tecnologías, entendiendo que el
+                                capital humano es el principal activo para enfrentar los desafíos de la transformación
+                                digital. Al mismo tiempo, trabajamos para fortalecer la articulación con el Estado, el
+                                sistema universitario y otros actores estratégicos, convencidos de que el desarrollo del
+                                sector se construye de manera colectiva. Invitamos a las empresas, instituciones y
+                                actores vinculados a la logística de última milla a sumarse a este espacio, participar
+                                activamente y contribuir a una red que promueve un sector más eficiente, innovador y
+                                sostenible para el futuro de la Argentina.
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- Doble Click Section -->
+                    <tr>
+                        <td style="padding-bottom: 20px;">
+                            <table cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <td align="left" valign="middle">
+                                        <a href="https://landing-correos.web.app/index.html#doble-click"
+                                            id="doble-click"
+                                            style="color: #0a3a78; font-size: 14px; text-decoration: none; font-weight: 800;">DOBLE
+                                            CLICK</a>
+                                    </td>
+                                </tr>
+                            </table>
+                            <div style="border-top: 1px solid #0a3a78; width: 100%; margin: 5px 0;"></div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="center">
+                            <!-- Cuerpo de la tarjeta con Badge Integrado -->
+                            <table cellpadding="0" cellspacing="0" width="100%"
+                                style="background-color: #dff2ff; border-radius: 30px;">
+                                <tr>
+                                    <!-- Celda para el Badge (Mitad fuera, mitad dentro) -->
+                                    <td colspan="2" align="left"
+                                        style="padding-left: 45px; height: 1px; font-size: 1px; line-height: 1px; mso-line-height-rule: exactly;">
+                                        <table cellpadding="0" cellspacing="0"
+                                            style="margin-top: -20px; position: relative; z-index: 1;">
+                                            <tr>
+                                                <td align="center" bgcolor="#ffffff"
+                                                    style="padding: 12px 25px; border-radius: 0 0 16px 16px; border-top: 0;">
+                                                    <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/LogoEPSA.png"
+                                                        alt="Logo EPSA" height="40"
+                                                        style="height: 40px; border: 0; display: block;" />
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="65%" valign="top" class="dc-col-content"
+                                        style="padding: 40px 25px 40px 45px;">
+                                        <table cellpadding="0" cellspacing="0" width="100%">
+                                            <tr>
+                                                <td align="left" class="dc-text">
+                                                    <h2 class="dc-h2"
+                                                        style="color: #0b4a8e; font-family: 'Red Hat Display', Arial, sans-serif; font-size: 26px; font-weight: 800; margin: 0 0 10px 0; line-height: 1.2; font-style: normal;">
+                                                        Logística sanitaria sin margen de error</h2>
+                                                    <h3 class="dc-h3"
+                                                        style="color: #1aa3cf; font-family: 'Red Hat Display', Arial, sans-serif; font-style: semi-bold; font-size: 16px; font-weight: 700; margin: 0 0 20px 0; line-height: 1.3;">
+                                                        Movilizar lo más sensible de la salud: El compromiso de EPSA
+                                                        Salud.</h3>
+                                                    <p class="dc-p"
+                                                        style="color: #0b4a8e; font-family: 'Red Hat Display', Arial, sans-serif; font-size: 14px; line-height: 1.5; margin-bottom: 25px; text-align: justify; margin-top: 0; mso-line-height-rule: exactly;">
+                                                        En la logística sanitaria no hay segundas oportunidades. No se
+                                                        trata solo de cumplir un plazo: se trata de garantizar la
+                                                        estabilidad de unavacuna, la
+                                                        integridad de una muestra biológica o la continuidad de un
+                                                        tratamiento médico.</p>
+                                                    <!-- Botón -->
+                                                    <table cellpadding="0" cellspacing="0" border="0"
+                                                        class="dc-button-table" style="margin: 0;">
+                                                        <tr>
+                                                            <td align="center">
+                                                                <a href="https://landing-correos.web.app/index.html#doble-click"
+                                                                    style="background-color: #72cef4; color: #ffffff; padding: 12px 24px; text-decoration: none; border-radius: 8px; font-weight: 700; font-size: 15px; display: inline-block; font-family: 'Red Hat Display', Arial, sans-serif;">
+                                                                    <table cellpadding="0" cellspacing="0">
+                                                                        <tr>
+                                                                            <td style="padding-right: 10px;">
+                                                                                <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/logos-42.png"
+                                                                                    alt="Logo EPSA" width="20"
+                                                                                    style="width: 20px; border: 0; display: block;" />
+                                                                            </td>
+                                                                            <td
+                                                                                style="color: #ffffff; font-weight: 700; font-size: 13px; font-family: 'Red Hat Display', Arial, sans-serif;">
+                                                                                Leer más...</td>
+                                                                        </tr>
+                                                                    </table>
+                                                                </a>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td width="35%" align="center" valign="middle" class="dc-col-image"
+                                        style="padding: 40px 30px 40px 0;">
+                                        <!-- Imagen vertical Portrait -->
+                                        <div
+                                            style="width: 140px; height: 250px; border-radius: 20px; display: block; margin: 0 auto; overflow: hidden;">
+                                            <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/Imagen1.jpeg"
+                                                alt="Imagen 1" width="140" height="250"
+                                                style="width: 140px; height: 250px; border-radius: 20px; display: block; object-fit: cover;" />
+                                        </div>
+                                        <div
+                                            style="color: #0b4a8e; font-family: 'Red Hat Display', Arial, sans-serif; font-size: 12px; padding-top: 15px; text-align: center;">
+                                            Pablo Magallanes.<br />Gerente comercial de EPSA Salud
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+
+                    <!-- Agenda Institucional -->
+                    <tr>
+                        <td>
+                            <table cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <td align="left" valign="middle">
+                                        <a href="https://landing-correos.web.app/index.html#agenda" id="agenda"
+                                            style="color: #0a3a78; font-size: 13px; text-decoration: none; font-weight: 800;">
+                                            AGENDA INSTITUCIONAL</a>
+                                    </td>
+                                    <td align="right" valign="bottom">
+                                        <a href="https://landing-correos.web.app/agenda.html#expande"
+                                            style="color: #ff0000; font-style: italic;  font-size: 13px; text-decoration: none;">Leer
+                                            más notas...</a>
+                                    </td>
+                                </tr>
+                            </table>
+                            <div style="border-top: 1px solid #0a3a78; width: 100%; margin: 5px 0 20px 0;"></div>
+                            <h2
+                                style="color: #0a3a78; font-size: 13px; font-size: 13px; font-size: 24px; font-weight: 800; text-align: left; margin-bottom: 15px;">
+                                AECAUM expande su red: Convoca a nuevas<br>empresas para liderar la logística de la
+                                Última Milla
+                            </h2>
+                            <p
+                                style="color: #7a7a7a; font-size: 15px; line-height: 1.6; text-align: center; text-align: left; ">
+                                Con 22 años de trayectoria y el respaldo de las empresas que gestionan el 46% de los
+                                envíos del país, la Cámara busca incorporar nuevos actores para fortalecer la
+                                representatividad, el networking y la competitividad del sector postal.
+                                <a href="https://landing-correos.web.app/agenda.html#expande"
+                                    style="color: #17b9ea; font-weight: 700; text-decoration: none;">
+                                    Leer más...
+                                </a>
+                            </p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+
+                    <!-- Comunidad Section -->
+                    <tr>
+                        <td>
+                            <a href="https://landing-correos.web.app/comunidad.html" id="comunidad"
+                                style="color: #0a3a78; font-style: bold; font-size: 13px; text-decoration: none; font-weight: 800;">NUESTRA
+                                COMUNIDAD</a>
+                            <div style="border-top: 1px solid #0a3a78; width: 100%; margin: 5px 0 20px 0;"></div>
+
+                            <table cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <td width="50%" bgcolor="#72cef4" align="center" style="padding: 40px 20px;"
+                                        class="community-card">
+                                        <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/LogosBlancos-14.png"
+                                            alt="Logos 14" width="300" style="border: 0;" />
+                                    </td>
+                                    <td width="50%" bgcolor="#f4faff" align="center" style="padding: 40px 20px;"
+                                        class="community-card">
+                                        <h4
+                                            style="color: #0a3a78; font-size: 13px; font-size: 13px; font-size: 18px; font-weight: 800; margin: 0 0 10px 0;">
+                                            Blue Mail fortalece su presencia en Europa</h4>
+                                        <p style="color: #5e6f7d; font-size: 13px; margin-bottom: 20px;">Anunció la
+                                            apertura de su nueva sucursal operativa en Madrid.</p>
+                                        <a href="https://landing-correos.web.app/comunidad.html#Bluemail"
+                                            style="background-color: #72cef4; color: #ffffff; padding: 10px 20px; text-decoration: none; border-radius: 6px; font-weight: 700; font-size: 13px; display: inline-block;">
+                                            <table cellpadding="0" cellspacing="0">
+                                                <tr>
+                                                    <td style="padding-right: 8px;">
+                                                        <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/logos-42.png"
+                                                            alt="logos 42" alt="icon" width="18"
+                                                            style="width: 18px; border: 0; display: block;" />
+                                                    </td>
+                                                    <td style="color: #ffffff; font-weight: 700; font-size: 13px;">
+                                                        Leer
+                                                        más...</td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="50%" bgcolor="#f4faff" align="center" style="padding: 40px 20px;"
+                                        class="community-card">
+                                        <h4
+                                            style="color: #0a3a78; font-size: 13px; font-size: 13px; font-size: 18px; font-weight: 800; margin: 0 0 10px 0;">
+                                            Andreani presentó su Reporte 2025</h4>
+                                        <p style="color: #5e6f7d; font-size: 13px; margin-bottom: 20px;">Pone el
+                                            foco en
+                                            IA, automatización y logística sostenible.</p>
+                                        <a href="https://landing-correos.web.app/comunidad.html#Andreani"
+                                            style="background-color: #72cef4; color: #ffffff; padding: 10px 20px; text-decoration: none; border-radius: 6px; font-weight: 700; font-size: 13px; display: inline-block;">
+                                            <table cellpadding="0" cellspacing="0">
+                                                <tr>
+                                                    <td style="padding-right: 8px;">
+                                                        <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/logos-42.png"
+                                                            alt="logos 42" alt="icon" width="18"
+                                                            style="width: 18px; border: 0; display: block;" />
+                                                    </td>
+                                                    <td style="color: #ffffff; font-weight: 700; font-size: 13px;">
+                                                        Leer
+                                                        más...</td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                    <td width="50%" bgcolor="#72cef4" align="center" style="padding: 40px 20px;"
+                                        class="community-card">
+                                        <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/LogosBlancos-15.png"
+                                            alt="Logos 15" width="300" style="border: 0;" />
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="50%" bgcolor="#72cef4" align="center" style="padding: 40px 20px;"
+                                        class="community-card">
+                                        <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/LogosBlancos-16.png"
+                                            alt="Logos Blancos 16" alt="Logos 16" width="300" style="border: 0;" />
+                                    </td>
+                                    <td width="50%" bgcolor="#f4faff" align="center" style="padding: 40px 20px;"
+                                        class="community-card">
+                                        <h4
+                                            style="color: #0a3a78; font-size: 13px; font-size: 13px; font-size: 18px; font-weight: 800; margin: 0 0 10px 0;">
+                                            La Postal lanza una nueva plataforma</h4>
+                                        <p style="color: #5e6f7d; font-size: 13px; margin-bottom: 20px;">Para el
+                                            envío
+                                            de cartas documento, diseñada para integrar tecnología, trazabilidad y
+                                            respaldo físico en un mismo sistema.</p>
+                                        <a href="https://landing-correos.web.app/comunidad.html#postal"
+                                            style="background-color: #72cef4; color: #ffffff; padding: 10px 20px; text-decoration: none; border-radius: 6px; font-weight: 700; font-size: 13px; display: inline-block;">
+                                            <table cellpadding="0" cellspacing="0">
+                                                <tr>
+                                                    <td style="padding-right: 8px;">
+                                                        <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/logos-42.png"
+                                                            alt="logos 42" alt="icon" width="18"
+                                                            style="width: 18px; border: 0; display: block;" />
+                                                    </td>
+                                                    <td style="color: #ffffff; font-weight: 700; font-size: 13px;">
+                                                        Leer
+                                                        más...</td>
+                                                </tr>
+                                            </table>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+
+                    <!-- Sector y Contexto -->
+                    <tr>
+                        <td>
+                            <table cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <td align="left" valign="middle">
+                                        <a href="https://landing-correos.web.app/sector.html" id="contexto"
+                                            style="color: #0a3a78; font-size: 14px; text-decoration: none; font-weight: 800; ">
+                                            SECTOR Y CONTEXTO</a>
+                                    </td>
+                                    <td align="right" valign="bottom">
+                                        <a href="https://landing-correos.web.app/index.html#contexto"
+                                            style="color: #ff0000; font-style: italic; font-weight: 500; font-size: 13px; text-decoration: none;">Leer
+                                            más notas...</a>
+                                    </td>
+                                </tr>
+                            </table>
+                            <div style="border-top: 1px solid #0a3a78; width: 100%; margin: 5px 0 20px 0;"></div>
+
+                            <h2
+                                style="color: #0a3a78; font-size: 25px; font-weight: 800; text-align: left; margin-bottom: 10px;">
+                                Desaprender la fuerza para liderar con escucha:<br> La evolución del hombre en la
+                                logística
+                            </h2>
+                            <p
+                                style="color: #1aa3cf; font-style: semi-bold; font-size: 19px; font-weight: 600; text-align: left;">
+                                En este
+                                8M, además de celebrar a las mujeres, invitamos a los líderes<br> hombres a reflexionar
+                                sobre su rol en la construcción de una industria más justa</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="right" style="padding-bottom: 20px;">
+                            <a href="https://landing-correos.web.app/sector.html#Desaprender"
+                                style="background-color: #72cef4; color: #ffffff; padding: 10px 24px; text-decoration: none; border-radius: 8px; font-weight: 700; font-size: 15px; display: inline-block;">
+                                <table cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <td style="padding-right: 10px;">
+                                            <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/logos-42.png"
+                                                alt="icon" width="20" style="width: 20px; border: 0; display: block;" />
+                                        </td>
+                                        <td style="color: #ffffff; font-weight: 700; font-size: 15px;">
+                                            Ver más...
+                                        </td>
+                                    </tr>
+                                </table>
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div style="border-top: 1px solid #0a3a78; width: 100%; margin: 5px 0 20px 0;"></div>
+
+                            <h2
+                                style="color: #0a3a78; font-size: 25px; font-weight: 800; text-align: left; margin-bottom: 10px; ">
+                                Hacia una armonización regulatoria de la última milla
+                            </h2>
+                            <p
+                                style="color: #1aa3cf; font-style: semi-bold; font-size: 20px; font-weight: 600; text-align: left; line-height: 0.1">
+                                El camino para desarmar el costo argentino</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="right" style="padding-bottom: 20px;">
+                            <a href="https://landing-correos.web.app/sector.html#armonizaci%C3%B3n"
+                                style="background-color: #72cef4; color: #ffffff; padding: 10px 24px; text-decoration: none; border-radius: 8px; font-weight: 700; font-size: 15px; display: inline-block;">
+                                <table cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <td style="padding-right: 10px;">
+                                            <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/logos-42.png"
+                                                alt="icon" width="20" style="width: 20px; border: 0; display: block;" />
+                                        </td>
+                                        <td style="color: #ffffff; font-weight: 700; font-size: 15px;">
+                                            Ver más...
+                                        </td>
+                                    </tr>
+                                </table>
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div style="border-top: 1px solid #0a3a78; width: 100%; margin: 5px 0 20px 0;"></div>
+
+                            <h2
+                                style="color: #0a3a78; font-size: 25px; font-weight: 800; text-align: left; margin-bottom: 10px;">
+                                Mientras discutimos si la apertura destruye empleo,<br>
+                                hay un sector que está contratando.
+                                Nadie habla de eso.
+                            </h2>
+                            <p
+                                style="color: #1aa3cf; font-style: semi-bold; font-size: 20px; font-weight: 600; text-align: left;">
+                                Hace un tiempo tuve una conversación que me quedó dando vueltas.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="right" style="padding-bottom: 20px;">
+                            <a href="https://landing-correos.web.app/sector.html#empleo"
+                                style="background-color: #72cef4; color: #ffffff; padding: 10px 24px; text-decoration: none; border-radius: 8px; font-weight: 700; font-size: 15px; display: inline-block; ">
+                                <table cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <td style="padding-right: 10px;">
+                                            <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/logos-42.png"
+                                                alt="icon" width="20" style="width: 20px; border: 0; display: block;" />
+                                        </td>
+                                        <td style="color: #ffffff; font-weight: 700; font-size: 15px;">
+                                            Ver más...
+                                        </td>
+                                    </tr>
+                                </table>
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+
+                    <!-- Indices Section -->
+                    <tr>
+                        <td>
+                            <a href="https://landing-correos.web.app/index.html#indices" id="indices"
+                                style="color: #0a3a78; font-size: 13px; text-decoration: none; font-weight: 800;">
+                                ÍNDICE MENSUAL DE COSTOS</a>
+                            <div style="border-top: 1px solid #0a3a78; width: 100%; margin: 5px 0 20px 0;"></div>
+
+                            <h1
+                                style="color: #0a3a78; font-size: 24px; font-weight: 800; text-align: center; margin-bottom: 20px;">
+                                Índices de costos, Febrero /26</h1>
+                            <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/IndicesFEB.png" alt="Indices FEB"
+                                width="100%"
+                                style="width: 100%; display: block; border-radius: 12px; margin-bottom: 20px;" />
+
+                            <div align="center">
+                                <a href="https://landing-correos.web.app/index.html#indices"
+                                    style="border: 2px solid #1aa3cf; color: #1aa3cf; font-style: semi-bold; padding: 10px 30px; text-decoration: none; border-radius: 10px; font-weight: 700; font-size: 16px; display: inline-block;">
+                                    <table cellpadding="0" cellspacing="0">
+                                        <tr>
+                                            <td style="padding-right: 10px;">
+                                                <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/logosAECA-18.png"
+                                                    alt="logos AECA 18" alt="icon" width="20"
+                                                    style="width: 20px; border: 0; display: block;" />
+                                            </td>
+                                            <td
+                                                style="color: #1aa3cf; font-style: semi-bold; font-weight: 700; font-size: 16px;">
+                                                Ver más...
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </a>
+                                <div align="center" style="padding-top: 20px; padding-bottom: 20px;">
+                                    <div
+                                        style="border-top: 2px dashed #0a3a78; width: 100%; font-size: 1px; line-height: 1px;">
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td bgcolor="#0a3a78" align="center"
+                            style="padding: 40px 20px; border-top: 6px solid #1aa3cf; color: #ffffff; border-radius: 0 0 0 0;">
+                            <a href="https://mailchi.mp/correos/suscribite-a-nuestro-newsletter" target="_blank">
+                                <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/LOGOSOLOAECAUM.png"
+                                    alt="AECAUM" width="150" style="margin-bottom: 20px;" />
+                                <div
+                                    style="font-size: 18px; font-weight: 700; color: #ffffff; margin-bottom: 15px; text-decoration: none;">
+                                    Suscribirme al
+                                    Newsletter</div>
+                            </a>
+
+                            <table cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <!-- Legal -->
+                                    <td width="33%" align="center" valign="bottom" style="padding: 10px;">
+                                        <div style="font-weight: 700; font-size: 14px; margin-bottom: 5px;">Legal:</div>
+                                        <div style="font-size: 12px; line-height: 1.4;">Política de
+                                            Privacidad<br />Terminos y condiciones.</div>
+                                    </td>
+                                    <!-- Contacto y Redes -->
+                                    <td width="34%" align="center" valign="top" style="padding: 10px;">
+                                        <div style="font-size: 14px; margin-bottom: 10px;">Conectate con nosotros</div>
+                                        <table cellpadding="0" cellspacing="0"
+                                            style="margin-bottom: 10px; display: inline-block;">
+                                            <tr>
+                                                <td style="padding: 0 8px;">
+                                                    <a href="https://www.instagram.com/aecaum.ultimamilla/?hl=es"
+                                                        style="text-decoration: none;">
+                                                        <img src="https://img.icons8.com/ios-glyphs/30/ffffff/instagram-new.png"
+                                                            width="24" alt="Instagram"
+                                                            style="display: block; border: 0;" />
+                                                    </a>
+                                                </td>
+                                                <td style="padding: 0 8px;">
+                                                    <a href="https://www.linkedin.com/company/aeca-correos-privados/"
+                                                        style="text-decoration: none;">
+                                                        <img src="https://img.icons8.com/ios-glyphs/30/ffffff/linkedin.png"
+                                                            width="24" alt="LinkedIn"
+                                                            style="display: block; border: 0;" />
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <div style="font-weight: 700; font-size: 14px; margin-bottom: 5px;">
+                                            aecaum.ultimamilla</div>
+                                        <div style="font-size: 12px; line-height: 1.5;">
+                                            <a href="mailto:aeca@correos.org.ar"
+                                                style="color: #17b9ea; text-decoration: none;">aeca@correos.org.ar</a><br />
+                                            <a href="http://www.correos.org.ar" target="_blank"
+                                                style="color: #17b9ea; text-decoration: none;">www.correos.org.ar</a>
+                                        </div>
+                                    </td>
+                                    <!-- Darte de baja -->
+                                    <td width="33%" align="center" valign="bottom" style="padding: 10px;">
+                                        <div style="font-weight: 700; font-size: 14px; margin-bottom: 5px;">Darte de
+                                            baja</div>
+                                        <div style="font-size: 12px;">
+                                            <a href="*|UNSUB|*" style="color: #ffffff; text-decoration: none;">Si vos no
+                                                deseas
+                                                recibir este mail</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <!-- Franja Azul Clarito (Dirección) -->
+                    <tr>
+                        <td bgcolor="#17b9ea" align="center"
+                            style="padding: 15px 20px; color: #ffffff; font-size: 13px; font-weight: 500; border-radius: 0 0 10px 10px;">
+                            Colectora Panamericana 264 - Piso 1 Of. 4 - B1640, Martínez, Bs. As.
+                        </td>
+                    </tr>
+                    <!-- Copyright -->
+                    <tr>
+                        <td align="center" style="padding: 20px 0; color: #0a3a78; font-size: 13px;">
+                            &copy; 2026, aecaum. Todos los derechos reservados.
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>

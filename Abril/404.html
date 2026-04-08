@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Página no encontrada | Conecta Newsletter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Red+Hat+Display:wght@300..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+    <link rel="icon" href="./assets/logos AECA-18.png">
+
+    <style>
+        :root {
+            --blue-900: #0a3a78;
+            --blue-500: #00aae6;
+            --text-500: #6d8089;
+            --light-blue: #72cef4;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Red Hat Display", sans-serif;
+            background-color: #ffffff;
+            color: var(--text-500);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 600px;
+            padding: 40px 24px;
+            width: 100%;
+        }
+
+        .logo {
+            margin-bottom: 48px;
+        }
+
+        .logo img {
+            max-width: 300px;
+            width: 100%;
+            height: auto;
+        }
+
+        .error-code {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 120px;
+            font-weight: 800;
+            color: var(--light-blue);
+            line-height: 1;
+            margin: 0;
+            text-shadow: 0 10px 20px rgba(114, 206, 244, 0.2);
+        }
+
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--blue-900);
+            margin: 20px 0 16px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            color: var(--text-500);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background-color: var(--blue-900);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(10, 58, 120, 0.2);
+        }
+
+        .btn:hover {
+            background-color: var(--blue-500);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(0, 170, 230, 0.3);
+        }
+
+        .btn i {
+            font-size: 22px;
+        }
+
+        @media (max-width: 480px) {
+            .error-code {
+                font-size: 80px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <a href="index.html">
+                <img src="./assets/COnecta Newsletter LOGO.png" alt="Conecta Newsletter Logo">
+            </a>
+        </div>
+        
+        <h2 class="error-code">404</h2>
+        <h1>Página no encontrada</h1>
+        <p>Lo sentimos, la página que buscas no existe o ha sido movida.</p>
+        
+        <a href="index.html" class="btn">
+            <i class="ti ti-home"></i>
+            Volver al Inicio
+        </a>
+    </div>
+
+    <!-- Rastreador de interacciones (CTRL + SHIFT + D para descargar datos) -->
+    <script src="js/interactions.js"></script>
+</body>
+
+</html>
+
