@@ -529,7 +529,20 @@ li strong {
     position: absolute;
     top: -10px;
     left: 80px;
-    background: #72cef4;
+    background:var(--blue-500);
+    padding: 0 30px;
+    border-radius: 0 0 30px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.sponsor-badge2 {
+    position: absolute;
+    top: -10px;
+    left: 80px;
+    background: #ffffff;
     padding: 0 30px;
     border-radius: 0 0 30px 30px;
     display: flex;
@@ -1607,15 +1620,18 @@ li strong {
         height: 200px;
     }
 
-    .sponsor-badge {
+    .sponsor-badge,
+    .sponsor-badge2 {
         top: 0.5px;
         left: 45px;
         padding: 10px 20px;
     }
 
-    .sponsor-badge img {
-        height: 25px;
+    .sponsor-badge img,
+    .sponsor-badge2 img {
+        height: 40px;
     }
+
 
     .sponsor-copy {
         padding: 30px 15px 40px;
