@@ -491,7 +491,7 @@ li strong {
 .sponsor-card-wrapper {
     background: #00a9e61f;
     width: 100%;
-    padding: 18px 24px;
+    padding: 18px 12px;
     margin: 30px 0;
     border-radius: 4px;
 }
@@ -506,7 +506,7 @@ li strong {
     display: flex;
     flex-direction: column;
     overflow: visible;
-    width: min(900px, 94vw);
+    width: min(1250px, 96vw);
     box-shadow: none;
 }
 
@@ -599,7 +599,7 @@ li strong {
     line-height: 1;
     font-weight: 800;
     letter-spacing: -0.02em;
-    max-width: 960px;
+    max-width: none;
     text-align: center;
 }
 
@@ -617,21 +617,21 @@ li strong {
     font-size: 30px;
     line-height: 1.2;
     font-weight: 600;
-    max-width: 960px;
-    text-align: center;
+    max-width: none;
+    text-align: center !important;
 }
 
 .sponsor-text {
-    max-width: 960px;
+    max-width: none;
     margin: 0 auto;
-    text-align: left;
+    text-align: justify;
 }
 
 .sponsor-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 60px;
-    margin-bottom: 20px;
+    margin-bottom: -80px;
 }
 
 .sponsor-grid p {
@@ -1205,7 +1205,7 @@ li strong {
 }
 
 .Editorial {
-    width: min(1200px, 94vw);
+    width: min(1250px, 96vw);
     margin: 8px auto 20px;
 
 }
@@ -1219,10 +1219,11 @@ li strong {
 .content p,
 .content article,
 .text-block p {
-    max-width: 960px;
+    max-width: none;
     margin-left: auto;
     margin-right: auto;
     width: 100%;
+    text-align: justify;
     animation: fadeInUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) backwards;
 }
 
@@ -1389,6 +1390,7 @@ li strong {
     margin: 0 auto clamp(20px, 4vh, 44px);
     max-width: 800px;
     width: 100%;
+    text-align: center !important;
 }
 
 
@@ -1711,7 +1713,7 @@ li strong {
 
 /* --- Nuestra Comunidad Grid (2x3) --- */
 .comunidad-section {
-    width: min(1200px, 94vw);
+    width: min(1250px, 96vw);
     margin: 40px auto 80px;
 }
 
@@ -1730,7 +1732,7 @@ li strong {
     position: relative;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     padding: 60px;
     overflow: hidden;
 }
@@ -1748,8 +1750,8 @@ li strong {
 
 .comunidad-card--text {
     background: #eff8fd;
-    text-align: center;
-    align-items: center;
+    text-align: left;
+    align-items: flex-start;
 }
 
 .comunidad-badge {
@@ -1809,14 +1811,15 @@ img.hero-overlay {
 }
 
 .comunidad-btn {
-    display: inline-flex;
+    display: flex;
     align-items: center;
+    justify-content: flex-start;
     background: #72cef4;
     border-radius: 12px;
     color: #ffffff;
     text-decoration: none;
     height: 42px;
-    padding-right: 22px;
+    padding-right: 30px;
     font-weight: 600;
     font-size: 20px;
     gap: 14px;
@@ -1826,7 +1829,7 @@ img.hero-overlay {
 
 .comunidad-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(114, 206, 244, 0.4);
+    box-shadow: 0 8px 20px #72cef4;
 }
 
 .comunidad-btn-icon {
@@ -1851,6 +1854,7 @@ img.hero-overlay {
 
 .comunidad-btn-text {
     font-style: italic;
+    
 }
 
 /* Tablet/Mobile adaptation */
@@ -1999,7 +2003,7 @@ img.hero-overlay {
 .stats-list {
     list-style: none;
     padding: 0;
-    width: min(960px, 100%);
+    width: 100%;
     margin: 30px auto;
     color: var(--blue-900);
 }
