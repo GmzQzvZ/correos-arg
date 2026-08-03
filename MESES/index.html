@@ -54,7 +54,7 @@
         <!-- MARZO -->
         <a href="Marzo/" class="month-card" id="card-marzo">
             <div class="month-card__image">
-                <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/portada.jpeg" alt="Edición Marzo">
+                <img src="assets/marzo.png" alt="Edición Marzo">
                 <div class="month-card__badge">Edición #01</div>
             </div>
             <div class="month-card__content">
@@ -69,7 +69,7 @@
         <!-- ABRIL -->
         <a href="Abril/" class="month-card" id="card-abril">
             <div class="month-card__image">
-                <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/portada.jpeg" alt="Edición Abril">
+                <img src="assets/abril.jpg" alt="Edición Abril">
                 <div class="month-card__badge">Edición #02</div>
             </div>
             <div class="month-card__content">
@@ -84,7 +84,7 @@
         <!-- Mayo -->
         <a href="Mayo/" class="month-card" id="card-mayo">
             <div class="month-card__image">
-                <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/portada.jpeg" alt="Edición Mayo">
+                <img src="assets/mayo.png" alt="Edición Mayo">
                 <div class="month-card__badge">Edición #03</div>
             </div>
             <div class="month-card__content">
@@ -99,12 +99,27 @@
         <!-- Junio -->
         <a href="Junio/" class="month-card" id="card-junio">
             <div class="month-card__image">
-                <img src="https://r2.fivemanage.com/MfeHpBFNP9b0bx7GdZMbE/portada.jpeg" alt="Edición Junio">
+                <img src="assets/junio.png" alt="Edición Junio">
                 <div class="month-card__badge">Edición #04</div>
             </div>
             <div class="month-card__content">
                 <div class="month-card__subtitle">Junio 2026</div>
                 <h2 class="month-card__title">JUNIO</h2>
+                <div class="month-card__button">
+                    <i class="ti ti-external-link"></i> Abrir Newsletter
+                </div>
+            </div>
+        </a>
+
+                <!-- Julio -->
+        <a href="Julio/" class="month-card" id="card-julio">
+            <div class="month-card__image">
+                <img src="assets/julio.png" alt="Edición Julio">
+                <div class="month-card__badge">Edición #05</div>
+            </div>
+            <div class="month-card__content">
+                <div class="month-card__subtitle">Julio 2026</div>
+                <h2 class="month-card__title">JULIO</h2>
                 <div class="month-card__button">
                     <i class="ti ti-external-link"></i> Abrir Newsletter
                 </div>
@@ -186,3 +201,26 @@
 </body>
 
 </html>
+<script>
+    document.querySelectorAll(".js-share-btn").forEach(btn => {
+        btn.addEventListener("click", async (e) => {
+            e.preventDefault();
+            const url = window.location.href;
+            try {
+                await navigator.clipboard.writeText(url);
+                const textElement = btn.querySelector('span:last-child') || btn.querySelector('span');
+                const originalText = textElement.innerText;
+                textElement.innerText = "¡Copiado!";
+                setTimeout(() => { textElement.innerText = originalText; }, 2000);
+            } catch (err) {
+                const input = document.createElement("input");
+                input.value = url;
+                document.body.appendChild(input);
+                input.select();
+                document.execCommand("copy");
+                document.body.removeChild(input);
+                alert("Enlace copiado al portapapeles");
+            }
+        });
+    });
+</script>
