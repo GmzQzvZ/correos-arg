@@ -1,0 +1,67 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor de cada página */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+body img {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+
+    background-color: #fff;
+
+
+    /* Bordes */
+    border-radius: 4px;
+
+    /* Evita que se deformen */
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px 8px;
+        gap: 15px;
+    }
+
+    body img {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 2px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 5px 0;
+        gap: 8px;
+    }
+
+    body img {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+    }
+}

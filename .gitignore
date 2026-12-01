@@ -1,3 +1,2 @@
-# Ignore all assets directories
-**/assets/
-.qodo
+*.zip
+*.pdf
