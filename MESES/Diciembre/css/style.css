@@ -1279,6 +1279,106 @@ li strong {
     animation-delay: 0.5s;
 }
 
+.postal-gs1 {
+    position: relative;
+    max-width: 960px;
+    margin: 24px auto;
+    padding-left: 14px;
+    padding-right: 14px;
+    background-color: #eef3f8;
+    background-image: linear-gradient(#ff5a28, #ff5a28);
+    background-size: 4px 100%;
+    background-repeat: no-repeat;
+    box-sizing: border-box;
+}
+
+.postal-gs1 p {
+    max-width: none;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.sector-figures {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.sector-figure {
+    min-width: 0;
+    margin: 0;
+}
+
+.sector-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.sector-figure figcaption {
+    margin-top: 8px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .sector-figures {
+        grid-template-columns: 1fr;
+    }
+}
+
+.sector-glossary {
+    max-width: 760px;
+    margin: 28px auto 20px;
+    box-sizing: border-box;
+}
+
+.sector-glossary h3 {
+    margin: 0 0 8px;
+    padding-bottom: 10px;
+    color: var(--blue-900);
+    font-size: 18px;
+    border-bottom: 2px solid var(--blue-500);
+}
+
+.sector-glossary__list {
+    display: block;
+    margin: 0;
+}
+
+.sector-glossary__item {
+    display: grid;
+    grid-template-columns: minmax(190px, 0.8fr) 1.5fr;
+    gap: 12px;
+    padding: 7px 0;
+    border-bottom: 1px solid #d8e2eb;
+}
+
+.sector-glossary__item dt {
+    color: var(--blue-900);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.sector-glossary__item dd {
+    margin: 0;
+    color: var(--text-500);
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+@media (max-width: 640px) {
+    .sector-glossary {
+        max-width: 100%;
+    }
+
+    .sector-glossary__item {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+}
 
 .editorial-image-wrap {
     text-align: center;
